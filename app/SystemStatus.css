@@ -1,0 +1,152 @@
+/* Live status strip. Uses the variables from globals.css (--accent, --line, --muted, --quiet, --text, --font-mono). */
+
+.sys-strip {
+  --sys-ok: var(--accent);
+  --sys-warn: #f5b942;
+  --sys-fail: #ff6b5e;
+  --sys-idle: #5f6657;
+
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  min-height: 48px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font: 9px var(--font-mono);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.sys-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 0 22px;
+  border-right: 1px solid var(--line);
+  white-space: nowrap;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+.sys-item:first-child {
+  padding-left: 0;
+}
+
+.sys-spacer {
+  flex: 1 1 auto;
+}
+
+.sys-source {
+  border-right: 0;
+  padding-right: 0;
+}
+
+.sys-link:hover {
+  background: rgba(208, 240, 80, 0.05);
+}
+
+.sys-source:hover,
+.sys-commit:hover code {
+  color: var(--accent);
+}
+
+/* Headline status dot */
+
+.sys-headline {
+  color: var(--text);
+}
+
+.sys-unavailable .sys-headline {
+  color: var(--quiet);
+}
+
+.sys-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--sys-idle);
+}
+
+.sys-operational .sys-dot {
+  background: var(--sys-ok);
+  box-shadow: 0 0 12px rgba(208, 240, 80, 0.65);
+}
+
+.sys-degraded .sys-dot {
+  background: var(--sys-warn);
+  box-shadow: 0 0 12px rgba(245, 185, 66, 0.6);
+}
+
+.sys-loading .sys-dot {
+  animation: sys-pulse 1.4s ease-in-out infinite;
+}
+
+/* Build result */
+
+.sys-build b {
+  font-weight: 500;
+}
+
+.sys-build-passing {
+  color: var(--sys-ok);
+}
+
+.sys-build-failing {
+  color: var(--sys-fail);
+}
+
+.sys-build-running {
+  color: var(--sys-warn);
+}
+
+.sys-build-running b {
+  animation: sys-pulse 1.2s ease-in-out infinite;
+}
+
+/* Latest commit */
+
+.sys-commit code {
+  color: var(--text);
+  font: inherit;
+  letter-spacing: 0.04em;
+  text-transform: none;
+}
+
+.sys-commit-msg {
+  max-width: 280px;
+  overflow: hidden;
+  color: var(--quiet);
+  letter-spacing: 0.02em;
+  text-overflow: ellipsis;
+  text-transform: none;
+}
+
+@keyframes sys-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+@media (max-width: 760px) {
+  .sys-strip {
+    min-height: 0;
+    padding-block: 14px;
+    row-gap: 10px;
+    font-size: 8px;
+  }
+
+  .sys-item {
+    padding: 0 16px 0 0;
+    border-right: 0;
+  }
+
+  .sys-commit-msg,
+  .sys-spacer {
+    display: none;
+  }
+}

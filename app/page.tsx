@@ -29,6 +29,7 @@ import {
   FiShield,
   FiKey,
 } from 'react-icons/fi';
+import SystemStatus from './SystemStatus';
 type Project = {
   number: string;
   name: string;
@@ -562,6 +563,7 @@ export default function Home() {
         <div className="contact-links"><a href="mailto:chamindusandeepa339@gmail.com">EMAIL <ArrowUpRight /></a><a href="https://www.linkedin.com/in/chamidu-sandeepa-431025311" target="_blank" rel="noreferrer">LINKEDIN <ArrowUpRight /></a><a href="https://github.com/HMGChamidu" target="_blank" rel="noreferrer">GITHUB <ArrowUpRight /></a></div>
       </section>
 
+      <SystemStatus />
       <footer className="site-footer section-shell"><a href="#top" className="brand"><span>CS</span><i>.</i></a><span>© 2026 CHAMIDU SANDEEPA</span><a href="#top">BACK TO TOP ↑</a></footer>
     </main>
   );
