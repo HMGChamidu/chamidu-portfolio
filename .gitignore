@@ -17,3 +17,8 @@ chamidu-portfolio.zip
 *.zip
 preview.html
 preview-standalone.html
+# Keep the non-secret environment template in source control.
+!.env.example
+
+.env.local
+.env.*.local

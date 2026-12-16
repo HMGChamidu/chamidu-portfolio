@@ -1,14 +1,25 @@
+
 {
   "name": "chamidu-portfolio",
   "version": "1.0.0",
   "private": true,
+  "overrides": {
+  "next": {
+    "postcss": "^8.5.23"
+  }
+},
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "migrate:projects": "node scripts/import-projects.mjs"
   },
   "dependencies": {
+    "@portabletext/react": "^4.0.3",
+    "@portabletext/types": "^2.0.15",
+    "@sanity/client": "^7.28.0",
+    "@sanity/image-url": "^2.2.0",
     "next": "^15.5.28",
     "react": "19.1.1",
     "react-dom": "19.1.1",

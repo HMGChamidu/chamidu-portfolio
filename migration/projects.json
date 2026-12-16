@@ -1,0 +1,67 @@
+[
+  {
+    "title": "Private Message System",
+    "slug": "private-message-system",
+    "category": "Full-stack Web Application",
+    "description": "A secure, role-based messaging platform where visitors can submit private messages. Main Admins can access message contents, while regular admins receive individual notifications without viewing private messages.",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "MongoDB Atlas",
+      "Mongoose",
+      "bcrypt"
+    ],
+    "githubUrl": "https://github.com/HMGChamidu/private-message-system",
+    "liveDemoUrl": "https://private-message-system-10847owgt-chamindusandeepa339-3399.vercel.app",
+    "featured": true,
+    "displayOrder": 1
+  },
+  {
+    "title": "SmartPresence",
+    "slug": "smartpresence",
+    "category": "Attendance verification · Capstone",
+    "description": "A BLE-powered attendance platform designed around proximity validation, biometric device binding, and server-side verification.",
+    "technologies": ["Spring Boot", "React Native", "PostgreSQL", "AWS", "Terraform", "Docker"],
+    "featured": false,
+    "displayOrder": 2
+  },
+  {
+    "title": "MemoMap",
+    "slug": "memomap",
+    "category": "iOS application",
+    "description": "A personal memory app for capturing moments with photos, location details, maps, and searchable content.",
+    "technologies": ["SwiftUI", "Firebase", "Firestore", "MapKit", "Vision"],
+    "featured": false,
+    "displayOrder": 3
+  },
+  {
+    "title": "Containerized Web App",
+    "slug": "containerized-web-app",
+    "category": "DevOps practice project",
+    "description": "A multi-container Node.js and MySQL application exploring Dockerfiles, Compose networking, environment configuration, and deployment workflows.",
+    "technologies": ["Node.js", "Express", "Docker", "Compose", "MySQL"],
+    "githubUrl": "https://github.com/HMGChamidu/docker-node-mysql-app",
+    "featured": false,
+    "displayOrder": 4
+  },
+  {
+    "title": "Wolf CS Sri Lanka",
+    "slug": "wolf-cs-sri-lanka",
+    "category": "Responsive website",
+    "description": "A responsive web experience created to present products and provide a straightforward browsing experience across screen sizes.",
+    "technologies": ["HTML5", "CSS3", "JavaScript"],
+    "githubUrl": "https://github.com/HMGChamidu/MyFirstWebSite",
+    "featured": false,
+    "displayOrder": 5
+  },
+  {
+    "title": "Solar Generation API",
+    "slug": "solar-generation-api",
+    "category": "REST API · Coursework",
+    "description": "An API concept for organizing solar generation infrastructure and time-series readings across a geographic asset hierarchy.",
+    "technologies": ["Node.js", "Express", "MongoDB", "Mongoose"],
+    "featured": false,
+    "displayOrder": 6
+  }
+]

@@ -3,8 +3,7 @@ import type { ReactNode } from 'react';
 import './globals.css';
 import Snowfall from './Snowfall';
 
-// Set NEXT_PUBLIC_SITE_URL in Vercel (with https://) once the custom domain is live.
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://chamidu-portfolio.vercel.app';
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://chamidusandeepa.tech';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
