@@ -303,28 +303,7 @@ export default function Home({ projects }: { projects: ProjectSummary[] }) {
         <div className="hero-foot"><span>BASED IN MATARA, SRI LANKA</span><span>SCROLL TO EXPLORE <b>↓</b></span><span>AVAILABLE FOR INTERNSHIPS <i className="status-dot" /></span></div>
       </section>
 
-      <section className="focus-strip" aria-label="Engineering focus areas">
-        <div className="focus-strip-inner">
-          <p className="focus-strip-heading">ENGINEERING FOCUS <span>/ 03</span></p>
-          <div className="focus-strip-items">
-            <div className="focus-strip-item">
-              <span className="focus-strip-number">01</span>
-              <span className="focus-strip-name">DEVOPS ENGINEERING</span>
-              <span className="focus-strip-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div className="focus-strip-item">
-              <span className="focus-strip-number">02</span>
-              <span className="focus-strip-name">FULL-STACK DEVELOPMENT</span>
-              <span className="focus-strip-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div className="focus-strip-item">
-              <span className="focus-strip-number">03</span>
-              <span className="focus-strip-name">CLOUD SYSTEMS</span>
-              <span className="focus-strip-arrow" aria-hidden="true">↗</span>
-            </div>
-          </div>
-        </div>
-      </section>
+      <div className="ticker" aria-hidden="true"><div className="ticker-track"><span>DEVOPS ENGINEERING</span><b>✳</b><span>FULL-STACK DEVELOPMENT</span><b>✳</b><span>CLOUD SYSTEMS</span><b>✳</b><span>DEVOPS ENGINEERING</span><b>✳</b><span>FULL-STACK DEVELOPMENT</span><b>✳</b><span>CLOUD SYSTEMS</span><b>✳</b></div></div>
 
       <section className="work section-shell section-space" id="work">
         <div className="section-heading" data-reveal><div><p className="section-index">01 / SELECTED WORK</p><h2>Ideas into<br /><span>implementations.</span></h2></div><p className="section-note">A selection of projects, experiments, and engineering work that reflect what I enjoy building.</p></div>
