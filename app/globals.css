@@ -1305,3 +1305,150 @@ button:focus-visible {
     padding-top: 16px;
   }
 }
+
+/* Premium engineering focus strip — replaces the angled lime ticker. */
+.focus-strip {
+  position: relative;
+  width: 100%;
+  min-height: 116px;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 82% 50%, rgba(208, 240, 80, 0.075), transparent 36%),
+    linear-gradient(105deg, #090c12 0%, #10150d 52%, #090c12 100%);
+  border-top: 1px solid rgba(208, 240, 80, 0.14);
+  border-bottom: 1px solid rgba(208, 240, 80, 0.14);
+}
+
+.focus-strip::before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: linear-gradient(180deg, transparent, var(--accent), transparent);
+  box-shadow: 0 0 24px rgba(208, 240, 80, 0.28);
+}
+
+.focus-strip-inner {
+  width: min(1320px, calc(100% - 96px));
+  min-height: 116px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(150px, 0.55fr) minmax(0, 2fr);
+  align-items: center;
+  gap: 34px;
+}
+
+.focus-strip-heading {
+  margin: 0;
+  color: var(--muted);
+  font: 9px var(--font-mono);
+  letter-spacing: 0.13em;
+  white-space: nowrap;
+}
+
+.focus-strip-heading span {
+  color: var(--accent);
+  margin-left: 5px;
+}
+
+.focus-strip-items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+.focus-strip-item {
+  min-width: 0;
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0 20px;
+  border-left: 1px solid rgba(208, 240, 80, 0.16);
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.focus-strip-item:hover {
+  background: rgba(208, 240, 80, 0.045);
+  transform: translateY(-2px);
+}
+
+.focus-strip-number {
+  color: var(--accent);
+  font: 9px var(--font-mono);
+  opacity: 0.8;
+}
+
+.focus-strip-name {
+  color: #e6e9dd;
+  font: 9px var(--font-mono);
+  letter-spacing: 0.055em;
+  line-height: 1.6;
+}
+
+.focus-strip-arrow {
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 13px;
+  opacity: 0.55;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.focus-strip-item:hover .focus-strip-arrow {
+  opacity: 1;
+  transform: translate(2px, -2px);
+}
+
+@media (max-width: 1050px) {
+  .focus-strip-inner {
+    width: min(100% - 56px, 1320px);
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-block: 20px;
+  }
+
+  .focus-strip-items {
+    width: 100%;
+  }
+
+  .focus-strip-item:first-child {
+    border-left: 0;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .focus-strip-inner {
+    width: calc(100% - 40px);
+    gap: 10px;
+    padding-block: 18px;
+  }
+
+  .focus-strip-items {
+    grid-template-columns: 1fr;
+  }
+
+  .focus-strip-item,
+  .focus-strip-item:first-child {
+    min-height: 44px;
+    padding: 0 4px;
+    border-left: 0;
+    border-top: 1px solid rgba(208, 240, 80, 0.13);
+  }
+
+  .focus-strip-name {
+    font-size: 8px;
+  }
+
+  .focus-strip-arrow {
+    margin-left: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .focus-strip-item {
+    transition: none;
+  }
+}
